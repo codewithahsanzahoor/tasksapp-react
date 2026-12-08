@@ -42,4 +42,9 @@ yarn-debug.log*
 
 yarn-error.log*
 
-config.bat
+
+# env files (secrets)
+.env
+.env.*
+!.env.example
+!.example.env
